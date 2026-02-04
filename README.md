@@ -1,6 +1,6 @@
 # 🎬 PRELUDE - Plataforma de Trailers
 
-Puedes ver el proyecto desplegado en: [Enlace a GitHub Pages](https://gustavo-corpus.github.io/final_project)
+Puedes ver el proyecto desplegado en: [Enlace a GitHub Pages](https://gustavo-corpus.github.io/final_project_preludeo)
 
 ## Proyecto Front-End
 
